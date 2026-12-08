@@ -24,6 +24,8 @@ sudo dnf install -y stow
 
 # Editor
 sudo dnf install -y neovim tree-sitter-cli ripgrep fd-find fzf
+git clone https://github.com/LazyVim/starter ~/.config/nvim
+rm -rf ~/.config/nvim/.git
 
 # Git
 sudo dnf install -y git git-lfs gh git-filter-repo lazygit
