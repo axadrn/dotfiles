@@ -24,8 +24,6 @@ sudo dnf install -y stow
 
 # Editor
 sudo dnf install -y neovim tree-sitter-cli ripgrep fd-find fzf
-git clone https://github.com/LazyVim/starter ~/.config/nvim
-rm -rf ~/.config/nvim/.git
 
 # Git
 sudo dnf install -y git git-lfs gh git-filter-repo lazygit
@@ -91,7 +89,7 @@ sudo systemctl enable --now tailscaled
 sudo dnf install -y hcloud
 
 # Dotfiles
-stow git
+stow git nvim
 
 echo 'Done. Log out and back in for Docker.'
 echo 'Connect Tailscale: sudo tailscale up'
