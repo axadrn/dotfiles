@@ -12,5 +12,5 @@ omarchy pkg add github-cli stow git-lfs
 
 # Dotfiles: take over the files Omarchy made, then reset them to this repo
 
-stow --adopt omarchy git nvim
+stow --adopt omarchy git nvim herdr
 git restore .
