@@ -8,9 +8,10 @@ omarchy install service dropbox
 omarchy install service tailscale
 omarchy install browser brave
 omarchy install ai cli claude
+omarchy install dictation hex
 omarchy pkg add github-cli stow git-lfs
 
 # Dotfiles: take over the files Omarchy made, then reset them to this repo
 
-stow --adopt omarchy git nvim herdr
+stow --adopt omarchy git nvim herdr hex
 git restore .
