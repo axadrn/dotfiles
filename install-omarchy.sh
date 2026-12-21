@@ -8,7 +8,6 @@ omarchy install service dropbox
 omarchy install service tailscale
 omarchy install browser brave
 omarchy install ai cli claude
-omarchy install dictation hex
 omarchy pkg add github-cli stow
 
 # Theme
