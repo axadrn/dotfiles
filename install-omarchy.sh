@@ -10,6 +10,11 @@ omarchy install browser brave
 omarchy install ai cli claude
 omarchy pkg add github-cli stow
 
+# GitHub: log in, then add this computer's SSH key named like the computer
+[[ -f ~/.ssh/id_ed25519 ]] || ssh-keygen -t ed25519 -N "" -f ~/.ssh/id_ed25519
+gh auth login --git-protocol ssh --skip-ssh-key
+gh ssh-key add ~/.ssh/id_ed25519.pub --title "$(hostname)"
+
 # Theme
 omarchy theme set "Tokyo Night"
 
