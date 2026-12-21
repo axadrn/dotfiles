@@ -17,6 +17,3 @@ omarchy theme set "Tokyo Night"
 # Dotfiles: delete the configs Omarchy made, link the ones from this repo
 rm -rf ~/.config/{omarchy,hypr,nvim,git} ~/.config/herdr/config.toml
 stow */
-
-# Neovim follows the Omarchy theme
-ln -sf ~/.local/state/omarchy/current/theme/neovim.lua ~/.config/nvim/lua/plugins/theme.lua
