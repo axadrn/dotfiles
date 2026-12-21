@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 
 # Apps
 omarchy install service 1password
-omarchy install service dropbox
+omarchy install service dropbox # hidden in the Omarchy menu on 16K-page Macs, but runs; link via tray icon
 omarchy install service tailscale
 omarchy install browser brave
 omarchy install ai cli claude
