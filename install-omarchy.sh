@@ -12,7 +12,7 @@ omarchy pkg add github-cli stow
 
 # GitHub: log in, then add this computer's SSH key named like the computer
 [[ -f ~/.ssh/id_ed25519 ]] || ssh-keygen -t ed25519 -N "" -f ~/.ssh/id_ed25519
-gh auth login --git-protocol ssh --skip-ssh-key
+gh auth login --git-protocol ssh --skip-ssh-key --scopes admin:public_key
 gh ssh-key add ~/.ssh/id_ed25519.pub --title "$(hostname)"
 
 # Theme
