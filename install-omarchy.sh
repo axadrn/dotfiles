@@ -10,6 +10,11 @@ omarchy install browser brave
 omarchy install ai cli claude
 omarchy pkg add github-cli stow
 
+# Email and calendar: Fastmail web apps; email links open in the default browser
+omarchy webapp install "Email" "https://app.fastmail.com/" ""
+omarchy webapp install "Calendar" "https://app.fastmail.com/calendar/" ""
+xdg-mime default omarchy-browser.desktop x-scheme-handler/mailto
+
 # Theme
 omarchy theme set "Tokyo Night"
 

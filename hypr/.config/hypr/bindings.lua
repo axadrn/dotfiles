@@ -26,3 +26,8 @@
 -- Logitech MX Keys examples:
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
 -- o.bind("SUPER + PERIOD", nil, { panel = "omarchy.emojis" })
+
+-- Email and calendar on Fastmail instead of HEY
+o.rebind("SUPER + SHIFT + E", "Email", { webapp = "https://app.fastmail.com/" })
+hl.unbind("SUPER + SHIFT + ALT + E")
+o.rebind("SUPER + SHIFT + C", "Calendar", { webapp = "https://app.fastmail.com/calendar/" })
