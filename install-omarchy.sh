@@ -14,5 +14,5 @@ omarchy pkg add github-cli stow
 omarchy theme set "Tokyo Night"
 
 # Dotfiles: delete the configs Omarchy made, link the ones from this repo
-rm -rf ~/.config/{omarchy,hypr,nvim,git} ~/.config/herdr/config.toml ~/.bashrc ~/.bash_profile
+rm -rf ~/.config/{omarchy,hypr,nvim,git} ~/.config/herdr/config.toml ~/.bashrc
 stow */
