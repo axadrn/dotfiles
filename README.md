@@ -20,13 +20,12 @@ On the Fedora dev server, as your dev user:
 
 ## Changing things
 
-- **Settings:** edit as usual. The files in `$HOME` are symlinks into this repo, so just commit.
-- **New file:** move it into a package folder, then `cd ~/dotfiles && stow <package>`.
-- **New app:** install it, then add the line to the install script.
+Every folder here is linked whole into `$HOME`: `~/.config/hypr` is
+`~/dotfiles/hypr/.config/hypr`. Change, add or delete a file in either place
+and git sees it. Just commit.
+
+- **New app config:** make `<app>/.config/<app>/`, move the files in, run `./link.sh`.
+- **New app:** install it, then add the line to `install-omarchy.sh`.
+- **Link again** (safe any time): `./link.sh`
 
 Projects, secrets and databases are not here. Back them up yourself.
-
-## Git
-
-Every commit is signed with `~/.ssh/id_ed25519`. Add that key on GitHub once
-per machine as a signing key: `gh ssh-key add ~/.ssh/id_ed25519.pub --type signing`.

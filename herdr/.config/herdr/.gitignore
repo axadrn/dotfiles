@@ -1,0 +1,4 @@
+# herdr keeps sockets, logs and sessions here. Only the config belongs in git.
+*
+!.gitignore
+!config.toml

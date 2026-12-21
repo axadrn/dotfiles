@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "none",
+    "background": "glassy",
     "layout": {
       "center": [
         {
@@ -19,8 +19,8 @@
         {
           "cities": [
             {
-              "name": "Warsaw",
-              "zone": "Europe/Warsaw"
+              "name": "Berlin",
+              "zone": "Europe/Berlin"
             },
             {
               "name": "Dubai",
@@ -58,17 +58,13 @@
       ],
       "right": [
         {
-          "id": "omarchy.tray",
-          "pinned": [
-            "1Password_status_icon_1"
-          ],
-          "hidden": []
+          "id": "omarchy.tray"
         },
         {
-          "id": "omarchy.tailscale"
-        },
-        {
-          "id": "omarchy.dropbox"
+          "id": "omarchy.tailscale",
+          "recentMullvadRegions": [
+            "Poland\nWarsaw"
+          ]
         },
         {
           "id": "omarchy.camera"
@@ -95,8 +91,7 @@
           "id": "omarchy.monitor"
         },
         {
-          "id": "omarchy.power",
-          "showPercentage": false
+          "id": "omarchy.power"
         }
       ],
       "tray": [
@@ -108,6 +103,7 @@
     "position": "top"
   },
   "dock": {
+    "background": "auto",
     "pinned": [
       "folio",
       "omarchy-browser",
@@ -118,8 +114,7 @@
       "cliamp",
       "Game Vibes"
     ],
-    "position": "bottom",
-    "visibility": "hidden"
+    "position": "bottom"
   },
   "idle": {
     "lock": 300,
