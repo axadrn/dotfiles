@@ -24,8 +24,7 @@ Every folder here is linked whole into `$HOME`: `~/.config/hypr` is
 `~/dotfiles/hypr/.config/hypr`. Change, add or delete a file in either place
 and git sees it. Just commit.
 
-- **New app config:** make `<app>/.config/<app>/`, move the files in, run `./link.sh`.
+- **New app config:** make `<app>/.config/`, move `~/.config/<app>` in, run `stow */`.
 - **New app:** install it, then add the line to `install-omarchy.sh`.
-- **Link again** (safe any time): `./link.sh`
 
 Projects, secrets and databases are not here. Back them up yourself.
