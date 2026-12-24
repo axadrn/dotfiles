@@ -19,5 +19,5 @@ xdg-mime default omarchy-browser.desktop x-scheme-handler/mailto
 omarchy theme set "Tokyo Night"
 
 # Dotfiles: delete the configs Omarchy made, link the ones from this repo
-rm -rf ~/.config/{omarchy,hypr,nvim,git} ~/.config/herdr/config.toml ~/.bashrc
+rm -rf ~/.config/{omarchy,hypr,nvim,git,tmux} ~/.config/herdr/config.toml ~/.bashrc
 stow */

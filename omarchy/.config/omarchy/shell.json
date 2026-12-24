@@ -1,21 +1,20 @@
 {
   "bar": {
-    "background": "glassy",
+    "background": "none",
     "layout": {
-      "center": [
-        {
-          "format": "dddd HH:mm",
-          "formatAlt": "d MMMM 'W'ww yyyy",
-          "id": "omarchy.clock",
-          "verticalFormat": "HH\n—\nmm"
-        }
-      ],
+      "center": [],
       "centerBegin": [
         {
           "id": "omarchy.indicators"
         }
       ],
       "centerEnd": [
+        {
+          "format": "dddd HH:mm",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "omarchy.clock",
+          "verticalFormat": "HH\n—\nmm"
+        },
         {
           "cities": [
             {
@@ -43,9 +42,6 @@
         },
         {
           "id": "omarchy.weather"
-        },
-        {
-          "id": "omarchy.system-update"
         }
       ],
       "left": [
@@ -59,6 +55,9 @@
       "right": [
         {
           "id": "omarchy.tray"
+        },
+        {
+          "id": "axadrn.moin"
         },
         {
           "id": "omarchy.dropbox"
