@@ -8,7 +8,7 @@ omarchy install service dropbox # hidden in the Omarchy menu on 16K-page Macs, b
 omarchy install service tailscale
 omarchy install browser brave
 omarchy install ai cli claude
-omarchy pkg add github-cli stow
+omarchy pkg add github-cli stow go-task hcloud
 
 # Email and calendar: Fastmail web apps; email links open in the default browser
 omarchy webapp install "Email" "https://app.fastmail.com/" ""
