@@ -70,12 +70,13 @@
 -- hl.gesture({ fingers = 3, direction = "left", action = function() hl.dispatch(hl.dsp.focus({ direction = "l" })) end })
 -- hl.gesture({ fingers = 3, direction = "right", action = function() hl.dispatch(hl.dsp.focus({ direction = "r" })) end })
 
--- Caps Lock is Ctrl. Natural scrolling on the touchpad, like macOS.
+-- Caps Lock is Ctrl. Natural scrolling and no tap-to-click on the touchpad, like macOS.
 hl.config({
   input = {
     kb_options = "ctrl:nocaps",
     touchpad = {
       natural_scroll = true,
+      tap_to_click = false,
     },
   },
 })
