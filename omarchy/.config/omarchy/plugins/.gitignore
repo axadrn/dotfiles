@@ -1,3 +1,4 @@
-# Omarchy plugins installed via `omarchy plugin add` are separate git repos.
-axadrn.moin/
-axadrn.yapbird/
+# Plugins installed via `omarchy plugin add` are separate git repos.
+*
+!.gitignore
+!superwhisper-panel
