@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "none",
+    "background": "glassy",
     "layout": {
       "center": [],
       "centerBegin": [
@@ -57,6 +57,11 @@
           "id": "omarchy.tray"
         },
         {
+          "id": "axadrn.yapbird",
+          "backend": "claude",
+          "vibe": "short"
+        },
+        {
           "id": "axadrn.moin"
         },
         {
@@ -65,7 +70,8 @@
         {
           "id": "omarchy.tailscale",
           "recentMullvadRegions": [
-            "Poland\nWarsaw"
+            "Poland\nWarsaw",
+            "Germany\nBerlin"
           ]
         },
         {

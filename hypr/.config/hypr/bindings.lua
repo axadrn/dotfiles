@@ -31,3 +31,7 @@
 o.rebind("SUPER + SHIFT + E", "Email", { webapp = "https://app.fastmail.com/" })
 hl.unbind("SUPER + SHIFT + ALT + E")
 o.rebind("SUPER + SHIFT + C", "Calendar", { webapp = "https://app.fastmail.com/calendar/" })
+
+-- yapbird plugin (open panel OR 1-key dictate directly into English posts)
+o.bind("SUPER + ALT + X", "yapbird", { panel = "axadrn.yapbird" })
+o.bind("SUPER + ALT + T", "yapbird (Dictate)", "omarchy-shell axadrn.yapbird dictate")
