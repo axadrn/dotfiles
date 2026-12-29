@@ -107,6 +107,9 @@ tab_bar_right = [{ type = "zoom" }, { type = "hostname" }]
 # and it resolves on the server so remote sessions name the remote host.
 window_title = "{hostname}: {workspace}"
 
+# prefix+b hides the sidebar completely instead of leaving a narrow status rail
+sidebar_collapsed_mode = "hidden"
+
 # Agents that need attention come first, so the panel is a queue and not a
 # second copy of the spaces list
 agent_panel_sort = "priority"
