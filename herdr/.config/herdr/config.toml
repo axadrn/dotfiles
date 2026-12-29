@@ -55,7 +55,7 @@ rename_pane = "prefix+shift+o"
 
 # Windows -> tabs
 new_tab = "prefix+c"
-rename_tab = "prefix+r"
+rename_tab = ["prefix+,", "prefix+r"]
 close_tab = "prefix+k"
 switch_tab = ["prefix+1..9", "alt+1..9"]
 previous_tab = ["prefix+p", "alt+left"]
@@ -67,10 +67,18 @@ move_tab_next = "alt+shift+right"
 
 # Sessions -> workspaces
 new_workspace = "prefix+shift+c"
-rename_workspace = "prefix+shift+r"
+rename_workspace = ["prefix+$", "prefix+shift+r"]
 close_workspace = "prefix+shift+k"
 previous_workspace = ["prefix+shift+p", "alt+up"]
 next_workspace = ["prefix+shift+n", "alt+down"]
+
+# Like choose-tree on tmux's prefix+s: opens a list of all agents and terminals,
+# grouped by workspace
+goto = ["prefix+s", "prefix+g"]
+# Only moves the highlight in the sidebar's workspace list
+workspace_picker = "prefix+w"
+# herdr's default prefix+s is taken by the list above
+settings = "prefix+shift+s"
 
 [ui]
 accent = "blue"
@@ -98,6 +106,14 @@ tab_bar_right = [{ type = "zoom" }, { type = "hostname" }]
 # the basename of the pane cwd. This is what Hyprland shows in the group bar,
 # and it resolves on the server so remote sessions name the remote host.
 window_title = "{hostname}: {workspace}"
+
+# Agents that need attention come first, so the panel is a queue and not a
+# second copy of the spaces list
+agent_panel_sort = "priority"
+
+[ui.sidebar.agents]
+# One row per agent. The tab tells agents in the same workspace apart
+rows = [["state_icon", "workspace", "tab"]]
 
 [ui.sidebar.spaces]
 # Just the workspace name, no second row with git branch and status
