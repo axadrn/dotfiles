@@ -40,6 +40,17 @@ local function ancestor_process_named(name)
 end
 
 function M.setup()
+  -- On Omarchy use the system provider (updated with Omarchy); local fallback elsewhere.
+  local system_provider = "/usr/share/omarchy-nvim/config/lua/config/remote_clipboard.lua"
+  local chunk = vim.uv.fs_stat(system_provider) and loadfile(system_provider)
+  if chunk then
+    local ok, provider = pcall(chunk)
+    if ok and type(provider) == "table" and type(provider.setup) == "function" then
+      provider.setup()
+      return
+    end
+  end
+
   local in_tmux = vim.env.TMUX ~= nil
   local in_ssh = vim.env.SSH_TTY ~= nil or vim.env.SSH_CONNECTION ~= nil
   local in_herdr = vim.env.HERDR_PANE_ID ~= nil or ancestor_process_named("herdr")
@@ -106,10 +117,18 @@ function M.setup()
       local cmd
       -- tmux's buffer is shared between Neovim instances on the server. Over
       -- SSH, prefer it to the remote machine's unrelated graphical clipboard.
-      if has_tmux and register == "+" and (in_ssh or not has_wayland)
-        and vim.g.omarchy_remote_clipboard_osc52 ~= false then
-        local buffers = vim.fn.systemlist({ "tmux", "display-message", "-p",
-          "#{buffer_name}\n#{@omarchy-nvim-cleared-buffer}" })
+      if
+        has_tmux
+        and register == "+"
+        and (in_ssh or not has_wayland)
+        and vim.g.omarchy_remote_clipboard_osc52 ~= false
+      then
+        local buffers = vim.fn.systemlist({
+          "tmux",
+          "display-message",
+          "-p",
+          "#{buffer_name}\n#{@omarchy-nvim-cleared-buffer}",
+        })
         if vim.v.shell_error ~= 0 then
           return vim.deepcopy(last_copy[register] or { {}, "v" })
         end
@@ -148,8 +167,8 @@ function M.setup()
     cache_enabled = 0,
   }
 
-  -- LazyVim clears this over SSH. Users can opt out before setup or override
-  -- the option afterward in config/options.lua.
+  -- Users can opt out via vim.g.omarchy_remote_clipboard_sync = false before
+  -- setup or override the option afterward.
   if vim.g.omarchy_remote_clipboard_sync ~= false then
     vim.opt.clipboard:append("unnamedplus")
   end

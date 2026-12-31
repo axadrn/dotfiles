@@ -10,6 +10,22 @@ omarchy install browser brave
 omarchy install ai cli claude
 omarchy pkg add github-cli stow go-task hcloud
 
+# LSP
+omarchy pkg add lua-language-server
+omarchy pkg add pyright
+omarchy pkg add typescript-language-server
+omarchy pkg add bash-language-server
+omarchy pkg add gopls
+# Formatters
+omarchy pkg add stylua
+omarchy pkg add ruff
+omarchy pkg add prettier
+omarchy pkg add shfmt
+# Rust
+omarchy pkg add rustup
+rustup default stable
+rustup component add rust-analyzer
+
 # Email and calendar: Fastmail web apps; email links open in the default browser
 omarchy webapp install "Email" "https://app.fastmail.com/" ""
 omarchy webapp install "Calendar" "https://app.fastmail.com/calendar/" ""
